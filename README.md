@@ -1,4 +1,4 @@
-Hi there 👋
+Hi there,
 
 I'm Tiago Costa, an Electrical Engineer from Portugal with 15+ years in industrial equipment, software, PLC, validation and technical support.
 I'm now moving into **QA Automation and Data Analysis**, and building projects in Python.
