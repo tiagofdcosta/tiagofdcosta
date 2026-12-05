@@ -7,7 +7,7 @@ I'm now moving into **QA Automation and Data Analysis**, and building projects i
   - FAT/SAT;
   - Acceptance testing;
   - Troubleshooting of custom hardware and software;
-  - Log Analisys.
+  - Log Analysis.
 
 **Fun Facts**
   - I have three cats;
