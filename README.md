@@ -10,7 +10,7 @@ I'm now moving into **QA Automation and Data Analysis**, and building projects i
   - Log Analisys.
 
 **Fun Facts**
-  - I have tree cats;
+  - I have three cats;
   - I love a good coffee;
   - Passionate about the ocean;
   - Coding in Python every day.
