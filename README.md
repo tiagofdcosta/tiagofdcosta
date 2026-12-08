@@ -18,5 +18,6 @@ I'm now moving into **QA Automation and Data Analysis**, and building projects i
 
 ### Certificações
 
-[![Claude Academy](https://img.shields.io/badge/Claude%20Academy-Badge%20Verificado-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/5ec65d04204544022149d6b71b6353b6)
-[![Google](https://img.shields.io/badge/Google-Intro%20to%20Generative%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](LINK-DA-CREDENCIAL-GOOGLE)
+[![Claude Academy](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%3A%20Framework%20and%20Foundations-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/5ec65d04204544022149d6b71b6353b6)
+[![Google](https://img.shields.io/badge/Google-Intro%20to%20Large%20Language%20Models-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/1c9d1754-db33-431c-b01f-7f20e12a9df1/badges/29946531)
+[![Google](https://img.shields.io/badge/Google-Intro%20to%20Generative%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/1c9d1754-db33-431c-b01f-7f20e12a9df1/badges/29934286)
