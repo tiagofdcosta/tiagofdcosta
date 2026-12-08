@@ -1,7 +1,8 @@
 Hi there,
 
 I'm Tiago Costa, an Electrical Engineer from Portugal with 15+ years in industrial equipment, software, PLC, validation and technical support.
-I'm now moving into **QA Automation and Data Analysis**, and building projects in Python.
+Building projects in Python and learning all days about AI. 
+I'm now moving into **AI Engineer**.
 
 **Hands-on experience**
   - FAT/SAT;
@@ -11,9 +12,10 @@ I'm now moving into **QA Automation and Data Analysis**, and building projects i
 
 **Fun Facts**
   - I have three cats;
-  - I love a good coffee;
   - Passionate about the ocean;
-  - Coding in Python every day.
+  - I love a good coffee;
+  - Coding in Python every day;
+  - Learning about AI.
 
 
 ### Certificações
