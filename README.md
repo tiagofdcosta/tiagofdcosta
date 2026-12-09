@@ -13,7 +13,7 @@ I'm now moving into **AI Engineer**.
 **Fun Facts**
   - I have three cats;
   - Passionate about the nature;
-  - I love a good coffee;
+  - I love a good coffee.
 
 
 ### Certifications
