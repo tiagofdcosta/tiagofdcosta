@@ -14,8 +14,6 @@ I'm now moving into **AI Engineer**.
   - I have three cats;
   - Passionate about the ocean;
   - I love a good coffee;
-  - Coding in Python every day;
-  - Learning about AI.
 
 
 ### Certifications
