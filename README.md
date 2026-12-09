@@ -1,6 +1,6 @@
 Hi there,
 
-I'm Tiago Costa, an Electrical Engineer from Portugal with 15+ years in industrial equipment, software, PLC, validation and technical support.
+I'm Tiago Costa, an Electrical Engineer from Portugal with 10+ years in industrial equipment, software, PLC, validation and technical support.
 Building projects in Python and learning all days about AI. 
 I'm now moving into **AI Engineer**.
 
